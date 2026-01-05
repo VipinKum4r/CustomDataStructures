@@ -6,6 +6,7 @@
 #include <stdexcept>
 #include <ostream>
 #include <istream>
+#include <cstdint>
 
 class String
 {
